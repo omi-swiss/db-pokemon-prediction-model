@@ -2,6 +2,14 @@
 
 A Databricks and PySpark project that builds a reproducible market-intelligence dataset for Pokémon trading cards and surfaces potential pricing opportunities. It ingests card metadata and marketplace pricing, normalizes it into Delta tables, engineers market features, and compares rule-based signals with a baseline machine-learning model.
 
+## Skills demonstrated
+
+- **Data engineering:** multi-source REST API ingestion, pagination, rate-limit handling, Bronze/Silver/Gold modeling, schema normalization, and data-quality controls.
+- **Lakehouse engineering:** Databricks, PySpark, Spark SQL, Delta Lake, Unity Catalog, Databricks Asset Bundles, and secret management.
+- **Machine learning:** PySpark ML pipelines, categorical encoding, feature engineering, Random Forest regression, residual analysis, and model evaluation.
+- **Advanced analytics:** entity resolution, peer-group benchmarking, market-price analysis, explainable scoring, confidence weighting, and opportunity ranking.
+- **Engineering practices:** Python, pytest, Ruff, uv, Databricks Connect, CLI-based development, lineage, and auditable outputs.
+
 > **Project status:** The analytical notebook workflow is implemented. The repository also retains some Databricks Asset Bundle sample resources that are not part of the Pokémon pipeline; see [Current limitations](#current-limitations-and-next-steps).
 
 ## Why this project exists
